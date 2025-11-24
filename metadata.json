@@ -1,0 +1,5 @@
+{
+  "name": "Comprovante Volevar",
+  "description": "Gerador de comprovantes de compra estilo NF-e para uso interno.",
+  "requestFramePermissions": []
+}
